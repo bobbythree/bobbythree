@@ -6,7 +6,7 @@ I'm a freelance Software Engineer building custom software tailored to the needs
 
 - **[Clean N Sober](https://cleannsober.com)** — Ongoing software development, technical consulting, and management of a platform dedicated to addiction treatment and recovery, including its iOS and Android apps, web application, backend systems, and production infrastructure.
 
-- **Learnings & Entertainments** — Software development and technical consulting for a company specializing in corporate compliance training products. The project is a custom web platform for marketing, previewing, and selling training packages, featuring a customer-facing portal, SCORM integration, multilingual content and media management, and a comprehensive administrative panel.
+- **Learnings & Entertainments** — Software development and technical consulting for a company specializing in corporate compliance training products. The project is a custom web platform for marketing, previewing, and selling training packages, featuring a customer-facing portal, SCORM integration, multilingual content and media management, and a custom administrative panel.
 
 ## Personal Projects & Interests
 
